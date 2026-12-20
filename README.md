@@ -122,7 +122,7 @@ The full list, with what is inherited and what is not, is in the next section.
 
 ## Requirements
 
-- A PS3 model **without PS2 hardware compatibility** (the "non-BC" models, such as the Slim and the Super Slim), running **Cobra CFW**. Developed and tested on a PS3 Slim with **Evilnat 4.93 CEX**.
+- A PS3 model **without PS2 hardware compatibility** (the "non-BC" Fat and Slim models), running **Cobra CFW**. Tested on a **PS3 Fat** and a **PS3 Slim** (developed on **Evilnat 4.93 CEX**). The **Super Slim is not supported**.
 - **[webMAN-MOD](https://github.com/aldostools/webMAN-MOD)** installed and working. It mounts the ISO, shows the notifications and plays the sounds. **Recommended: turn off webMAN's mount notifications** (see [below](#recommended-webman-setting)).
 - An original **PS2 DVD** (single or dual layer) or **PS2 CD**.
 - Free space on the internal hard drive for the whole disc, plus 64 MB.
@@ -389,7 +389,7 @@ If you open an issue, please attach `plugin.log` (and `overlay.log` for a proble
 - **Dual-layer DVDs** are copied whole; this was tested to completion with Gran Turismo 4 (PAL, 5.66 GB) in the original project.
 - **Languages:** nine are shipped (English, Portuguese, French, Spanish, German, Italian, Japanese, Russian, Polish); only Portuguese has been seen on a console. Other consoles get English until someone adds a `[xx]` block.
 - **The installer replaces `system_plugin.rco` only on firmware 4.93.** Elsewhere it installs the Lite version; add the sounds by hand (or leave them out).
-- **Only one console and a few games have been tested** so far (a PS3 Slim on Evilnat 4.93 CEX). Reports from other consoles and firmwares are very welcome.
+- **Only two consoles and a few games have been tested** so far (a PS3 Fat and a PS3 Slim). The **Super Slim is not supported**. Reports from other firmwares are very welcome.
 
 ## Experimental features
 
