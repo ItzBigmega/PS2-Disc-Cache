@@ -11,12 +11,15 @@ on PS3 models without PS2 hardware, with a progress screen that looks like the X
   <img alt="License: GPL-3.0-or-later" src="https://img.shields.io/badge/license-GPL--3.0--or--later-green">
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center"><img src="docs/images/screenshot-cd.png" alt="The progress panel in the XMB while a PS2 CD is being copied" width="480"><br><sub>A PS2 CD (blue disc icon)</sub></td>
-    <td align="center"><img src="docs/images/screenshot-dvd.png" alt="The progress panel in the XMB while a PS2 DVD is being copied" width="480"><br><sub>A PS2 DVD (gold disc icon)</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/images/screenshot-cd.png" alt="The progress panel in the XMB while a PS2 CD is being copied" width="800"><br>
+  <sub>A PS2 CD (blue disc icon)</sub>
+</p>
+
+<p align="center">
+  <img src="docs/images/screenshot-dvd.png" alt="The progress panel in the XMB while a PS2 DVD is being copied" width="800"><br>
+  <sub>A PS2 DVD (gold disc icon)</sub>
+</p>
 
 > **A fork of [Calyps0man/PS2-on-NON-BC-PS3s](https://github.com/Calyps0man/PS2-on-NON-BC-PS3s).**
 > That project (version 0.3, November 2025) came up with the idea and the first working plugin: read a PS2 disc, copy it to an ISO, mount it through webMAN-MOD. Everything it does is still here. This fork adds an installer, a progress screen, notifications with sounds, game names, translations, a faster and safer copy, and more. See [What is new in this fork](#what-is-new-in-this-fork).
