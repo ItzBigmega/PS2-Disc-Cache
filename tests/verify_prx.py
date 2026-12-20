@@ -79,6 +79,13 @@ with p.open('rb') as f:
     want = {(b'sysPrxForUser', 0x24a1ea07), (b'vshtask', 0xa02d46e7), (b'vshmain', 0xeb757101),
 (b'sys_fs', 0xaa3b4bcd), (b'sys_net', 0x9c056962),
             (b'sys_net', 0x64f66d35), (b'sys_net', 0xdc751b40), (b'sys_net', 0x6db6e8cd), (b'sys_io', 0x8b72cda1)}
-    assert set(slots.values()) == want
+    want |= {(b'sysPrxForUser', 0xbdb18f83), (b'xsetting', 0x0af1f161)}
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('gm', Path(__file__).resolve().parents[1] / 'overlay/gen_module.py')
+    src_txt = spec.loader.get_source('gm')
+    import re
+    want |= {(b'paf', int(m, 16)) for m in re.findall(r"\('imp_\w+', (0x[0-9a-f]{8})\)", src_txt.split('PAF = [')[1].split(']\nTRAMP')[0])}
+    assert set(slots.values()) == want, (set(slots.values()) ^ want)
+    assert len([1 for v in slots.values() if v[0] == b'paf']) == 16
 print(f'PASS: headers match webftp layout, {len(rel)//24} relocations at 20 load layouts, '
       f'exports, {len(slots)} imported functions in {(iend-imp)//0x2c} libraries, one trampoline per slot')

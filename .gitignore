@@ -1,0 +1,8 @@
+build/
+build_overlay/
+build_overlay_hook/
+__pycache__/
+*.sprx
+installer/pkgfiles/USRDIR/
+installer/build/
+installer/*.pkg

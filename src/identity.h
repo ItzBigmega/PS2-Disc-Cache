@@ -3,14 +3,17 @@
 #include <stdint.h>
 #include <stddef.h>
 typedef int (*sector_reader)(void *, uint32_t, uint32_t, void *);
-typedef struct { uint32_t blocks; uint64_t fingerprint; char serial[16]; char label[33]; } disc_id;
+#ifndef DL_MIN_EXTRA
+#define DL_MIN_EXTRA 65536 /* 128 MB beyond the PVD size means a second layer */
+#endif
+typedef struct { uint32_t blocks; uint64_t fingerprint; char serial[16]; char label[33]; uint32_t layer0; } disc_id;
 static uint32_t le32(const unsigned char *p) { return (uint32_t)p[0]|(uint32_t)p[1]<<8|(uint32_t)p[2]<<16|(uint32_t)p[3]<<24; }
 static uint32_t be32(const unsigned char *p) { return (uint32_t)p[3]|(uint32_t)p[2]<<8|(uint32_t)p[1]<<16|(uint32_t)p[0]<<24; }
 static uint64_t hash_bytes(uint64_t h,const unsigned char *p,size_t n) { while(n--) {h^=*p++; h*=UINT64_C(1099511628211);} return h; }
 static int equal_bytes(const void *a,const void *b,size_t n) { const unsigned char *x=a,*y=b; while(n--) if(*x++!=*y++)return 0; return 1; }
 /* Bounded ISO9660 parsing. Identification includes PVD, BOOT2, and distributed
  * sectors. This is an identity fingerprint, not a cryptographic proof of every byte. */
-static int identify(sector_reader read,void *ctx,disc_id *id) {
+static int identify(sector_reader read,void *ctx,uint64_t capacity,disc_id *id) {
  unsigned char b[2048],cnf[2049]; uint32_t root,bytes,extent=0,len=0;
  if(read(ctx,16,1,b)||b[0]!=1||!equal_bytes(b+1,"CD001",5)||b[6]!=1)return -1;
  id->blocks=le32(b+80);
@@ -42,6 +45,12 @@ static int identify(sector_reader read,void *ctx,disc_id *id) {
  }
  if(!id->serial[0])return -7;
  id->fingerprint=hash_bytes(id->fingerprint,cnf,len);
+ /* Dual-layer PS2 DVD: the PVD at sector 16 only covers layer 0. The caller
+  * passes the medium's real size (drive capacity, or ISO file size); if it is
+  * clearly larger (>128 MB) the whole medium is the disc. Single-layer discs
+  * keep the PVD size, so existing images still match. */
+ id->layer0=id->blocks;
+ if(capacity>(uint64_t)id->blocks+DL_MIN_EXTRA&&capacity<=5000000)id->blocks=(uint32_t)capacity;
  for(unsigned i=1;i<=8;i++) {uint32_t lba=(uint64_t)(id->blocks-1)*i/8; if(read(ctx,lba,1,b))return -8; id->fingerprint=hash_bytes(id->fingerprint,b,2048);}
  return 0;
 }

@@ -1,0 +1,277 @@
+# PS2 Disc Cache - translations (UTF-8).
+#
+# The plugin takes the section of the language of the console. A text that is missing from a section keeps its English text
+# (which is also built into the plugin), so a translation can be partial.
+#
+# Languages in this file: en (English), pt (Portuguese, Brazilian and European), fr (French), es (Spanish), de (German),
+# it (Italian), ja (Japanese), ru (Russian), pl (Polish). A console in any other language gets English.
+#
+# To add a language, copy the [en] section, change the code (ko zh fi sv da no tr nl are the other codes the plugin knows how to
+# ask the console for) and translate the texts.
+#
+#   \n     a line break
+#   {1} {2} {3}   the values the plugin puts in (the name of the game, a percentage, a number)
+#
+# language = auto uses the language of the console; a code here (language = en) forces that language.
+language = auto
+
+[en]
+ask_copy = This PS2 disc is not on the hard drive yet.\nPress R3 to copy it ({1} s left).
+copy_skipped = Copy skipped. Reinsert the disc to be asked again.
+copy_title = Copying PS2 disc: {1}\nPress L3 + R3 to cancel.
+copy_done = PS2 copy complete: {1}. Start the game from the disc icon in the Game menu.
+cancel_removed = PS2 disc removed. Copy cancelled.\n{1}\nUnfinished copy deleted. Reinsert the disc to start again.
+cancel_other = PS2 copy cancelled.\n{1}\nThe unfinished copy was deleted.
+no_space = Not enough free space on the hard drive for this disc.
+name_exists = A different file with the same name is already on the hard drive, so the copy was not started.
+copy_not_started = The copy could not start. The hard drive may be full or protected.
+info_copying = Copying your PS2 disc to the hard drive.\nPlease wait and do not start the game yet.\nPress L3 + R3 to cancel.
+info_checking = Copy finished. Checking that it is complete...
+progress_copy = Copying PS2 disc: {1}% ({2} of {3} GB)\nPlease do not start the game yet.\nPress L3 + R3 to cancel.
+progress_check = Checking copy: {1}% ({2} of {3} GB)\nPlease do not start the game yet.\nPress L3 + R3 to cancel.
+check_failed = The copy did not pass the final check and was removed. Please try again.
+copy_failed = Something went wrong while copying, so the unfinished copy was removed. Please try again.
+eject_failed = The disc could not be taken out. The game stays mounted.
+tidy_failed = Could not tidy up after the disc was removed.
+eject_after_unmount = The game was unmounted, but the disc could not be taken out.
+drive_open_failed = Could not read the disc. Take it out and insert it again.
+disc_unreadable = Could not read this disc. It may be dirty, scratched or not a PS2 game.
+scan_cancelled = Cancelled. Insert the disc again to try again.
+mount_failed = The copy is saved, but the game could not be set up automatically.
+start_failed = PS2 Disc Cache could not start.
+ready = PS2 Disc Cache is ready. Insert a PS2 disc.
+overlay_copying = Copying...
+overlay_checking = Verifying copy...
+overlay_warn = Do not remove the disc
+
+[pt]
+ask_copy = Este disco PS2 ainda não está no disco rígido.\nCarrega em R3 para o copiar ({1} s restantes).
+copy_skipped = Cópia ignorada. Volta a inserir o disco para ser perguntado de novo.
+copy_title = A copiar disco PS2: {1}\nCarrega em L3 + R3 para cancelar.
+copy_done = Cópia PS2 concluída: {1}. Inicia o jogo a partir do ícone do disco no menu Jogo.
+cancel_removed = Disco PS2 removido. Cópia cancelada.\n{1}\nCópia incompleta apagada. Volta a inserir o disco para recomeçar.
+cancel_other = Cópia PS2 cancelada.\n{1}\nA cópia incompleta foi apagada.
+no_space = Não há espaço livre suficiente no disco rígido para este disco.
+name_exists = Já existe no disco rígido um ficheiro diferente com o mesmo nome, por isso a cópia não foi iniciada.
+copy_not_started = Não foi possível iniciar a cópia. O disco rígido pode estar cheio ou protegido.
+info_copying = A copiar o teu disco PS2 para o disco rígido.\nAguarda e não inicies o jogo ainda.\nCarrega em L3 + R3 para cancelar.
+info_checking = Cópia terminada. A verificar se está completa...
+progress_copy = A copiar disco PS2: {1}% ({2} de {3} GB)\nNão inicies o jogo ainda.\nCarrega em L3 + R3 para cancelar.
+progress_check = A verificar a cópia: {1}% ({2} de {3} GB)\nNão inicies o jogo ainda.\nCarrega em L3 + R3 para cancelar.
+check_failed = A cópia não passou na verificação final e foi removida. Tenta novamente.
+copy_failed = Algo correu mal durante a cópia, por isso a cópia incompleta foi removida. Tenta novamente.
+eject_failed = Não foi possível retirar o disco. O jogo continua montado.
+tidy_failed = Não foi possível limpar depois de o disco ser removido.
+eject_after_unmount = O jogo foi desmontado, mas não foi possível retirar o disco.
+drive_open_failed = Não foi possível ler o disco. Retira-o e volta a inseri-lo.
+disc_unreadable = Não foi possível ler este disco. Pode estar sujo, riscado ou não ser um jogo PS2.
+scan_cancelled = Cancelado. Volta a inserir o disco para tentar de novo.
+mount_failed = A cópia está guardada, mas não foi possível preparar o jogo automaticamente.
+start_failed = O PS2 Disc Cache não conseguiu arrancar.
+ready = O PS2 Disc Cache está pronto. Insere um disco PS2.
+overlay_copying = A copiar...
+overlay_checking = A verificar a cópia...
+overlay_warn = Não removas o disco
+
+[fr]
+ask_copy = Ce disque PS2 n'est pas encore sur le disque dur.\nAppuyez sur R3 pour le copier ({1} s restantes).
+copy_skipped = Copie ignorée. Réinsérez le disque pour qu'on vous le redemande.
+copy_title = Copie du disque PS2 : {1}\nAppuyez sur L3 + R3 pour annuler.
+copy_done = Copie PS2 terminée : {1}. Lancez le jeu depuis l'icône du disque dans le menu Jeu.
+cancel_removed = Disque PS2 retiré. Copie annulée.\n{1}\nCopie incomplète supprimée. Réinsérez le disque pour recommencer.
+cancel_other = Copie PS2 annulée.\n{1}\nLa copie incomplète a été supprimée.
+no_space = Espace libre insuffisant sur le disque dur pour ce disque.
+name_exists = Un fichier différent portant le même nom existe déjà sur le disque dur ; la copie n'a donc pas été lancée.
+copy_not_started = La copie n'a pas pu démarrer. Le disque dur est peut-être plein ou protégé.
+info_copying = Copie de votre disque PS2 sur le disque dur.\nVeuillez patienter et ne lancez pas encore le jeu.\nAppuyez sur L3 + R3 pour annuler.
+info_checking = Copie terminée. Vérification en cours...
+progress_copy = Copie du disque PS2 : {1} % ({2} sur {3} Go)\nNe lancez pas encore le jeu.\nAppuyez sur L3 + R3 pour annuler.
+progress_check = Vérification de la copie : {1} % ({2} sur {3} Go)\nNe lancez pas encore le jeu.\nAppuyez sur L3 + R3 pour annuler.
+check_failed = La copie n'a pas réussi la vérification finale et a été supprimée. Veuillez réessayer.
+copy_failed = Une erreur s'est produite pendant la copie ; la copie incomplète a été supprimée. Veuillez réessayer.
+eject_failed = Impossible d'éjecter le disque. Le jeu reste monté.
+tidy_failed = Impossible de faire le ménage après le retrait du disque.
+eject_after_unmount = Le jeu a été démonté, mais le disque n'a pas pu être éjecté.
+drive_open_failed = Impossible de lire le disque. Retirez-le puis réinsérez-le.
+disc_unreadable = Impossible de lire ce disque. Il est peut-être sale, rayé ou ce n'est pas un jeu PS2.
+scan_cancelled = Annulé. Réinsérez le disque pour réessayer.
+mount_failed = La copie est enregistrée, mais le jeu n'a pas pu être préparé automatiquement.
+start_failed = PS2 Disc Cache n'a pas pu démarrer.
+ready = PS2 Disc Cache est prêt. Insérez un disque PS2.
+overlay_copying = Copie en cours...
+overlay_checking = Vérification de la copie...
+overlay_warn = Ne retirez pas le disque
+
+[es]
+ask_copy = Este disco de PS2 todavía no está en el disco duro.\nPulsa R3 para copiarlo (quedan {1} s).
+copy_skipped = Copia omitida. Vuelve a insertar el disco para que se te pregunte de nuevo.
+copy_title = Copiando disco de PS2: {1}\nPulsa L3 + R3 para cancelar.
+copy_done = Copia de PS2 completada: {1}. Inicia el juego desde el icono del disco en el menú Juego.
+cancel_removed = Disco de PS2 retirado. Copia cancelada.\n{1}\nSe ha borrado la copia incompleta. Vuelve a insertar el disco para empezar de nuevo.
+cancel_other = Copia de PS2 cancelada.\n{1}\nSe ha borrado la copia incompleta.
+no_space = No hay espacio libre suficiente en el disco duro para este disco.
+name_exists = Ya hay en el disco duro un archivo distinto con el mismo nombre, por lo que no se ha iniciado la copia.
+copy_not_started = No se pudo iniciar la copia. Puede que el disco duro esté lleno o protegido.
+info_copying = Copiando tu disco de PS2 al disco duro.\nEspera y no inicies todavía el juego.\nPulsa L3 + R3 para cancelar.
+info_checking = Copia terminada. Comprobando que está completa...
+progress_copy = Copiando disco de PS2: {1} % ({2} de {3} GB)\nNo inicies todavía el juego.\nPulsa L3 + R3 para cancelar.
+progress_check = Comprobando la copia: {1} % ({2} de {3} GB)\nNo inicies todavía el juego.\nPulsa L3 + R3 para cancelar.
+check_failed = La copia no superó la comprobación final y se eliminó. Inténtalo de nuevo.
+copy_failed = Algo salió mal al copiar, por lo que se eliminó la copia incompleta. Inténtalo de nuevo.
+eject_failed = No se pudo expulsar el disco. El juego sigue montado.
+tidy_failed = No se pudo limpiar tras retirar el disco.
+eject_after_unmount = El juego se desmontó, pero no se pudo expulsar el disco.
+drive_open_failed = No se pudo leer el disco. Sácalo y vuelve a insertarlo.
+disc_unreadable = No se pudo leer este disco. Puede estar sucio, rayado o no ser un juego de PS2.
+scan_cancelled = Cancelado. Vuelve a insertar el disco para intentarlo de nuevo.
+mount_failed = La copia está guardada, pero no se pudo preparar el juego automáticamente.
+start_failed = PS2 Disc Cache no pudo iniciarse.
+ready = PS2 Disc Cache está listo. Inserta un disco de PS2.
+overlay_copying = Copiando...
+overlay_checking = Comprobando la copia...
+overlay_warn = No retires el disco
+
+[de]
+ask_copy = Diese PS2-Disc befindet sich noch nicht auf der Festplatte.\nDrücke R3, um sie zu kopieren (noch {1} s).
+copy_skipped = Kopieren übersprungen. Lege die Disc erneut ein, um erneut gefragt zu werden.
+copy_title = PS2-Disc wird kopiert: {1}\nDrücke L3 + R3 zum Abbrechen.
+copy_done = PS2-Kopie abgeschlossen: {1}. Starte das Spiel über das Disc-Symbol im Menü Spiel.
+cancel_removed = PS2-Disc entfernt. Kopieren abgebrochen.\n{1}\nUnvollständige Kopie gelöscht. Lege die Disc erneut ein, um neu zu beginnen.
+cancel_other = PS2-Kopie abgebrochen.\n{1}\nDie unvollständige Kopie wurde gelöscht.
+no_space = Nicht genug freier Speicherplatz auf der Festplatte für diese Disc.
+name_exists = Auf der Festplatte befindet sich bereits eine andere Datei mit demselben Namen, daher wurde das Kopieren nicht gestartet.
+copy_not_started = Das Kopieren konnte nicht gestartet werden. Die Festplatte ist möglicherweise voll oder schreibgeschützt.
+info_copying = Deine PS2-Disc wird auf die Festplatte kopiert.\nBitte warten und das Spiel noch nicht starten.\nDrücke L3 + R3 zum Abbrechen.
+info_checking = Kopieren beendet. Vollständigkeit wird geprüft...
+progress_copy = PS2-Disc wird kopiert: {1} % ({2} von {3} GB)\nBitte das Spiel noch nicht starten.\nDrücke L3 + R3 zum Abbrechen.
+progress_check = Kopie wird geprüft: {1} % ({2} von {3} GB)\nBitte das Spiel noch nicht starten.\nDrücke L3 + R3 zum Abbrechen.
+check_failed = Die Kopie hat die abschließende Prüfung nicht bestanden und wurde entfernt. Bitte versuche es erneut.
+copy_failed = Beim Kopieren ist etwas schiefgelaufen, daher wurde die unvollständige Kopie entfernt. Bitte versuche es erneut.
+eject_failed = Die Disc konnte nicht ausgeworfen werden. Das Spiel bleibt eingebunden.
+tidy_failed = Das Aufräumen nach dem Entfernen der Disc ist fehlgeschlagen.
+eject_after_unmount = Das Spiel wurde ausgehängt, aber die Disc konnte nicht ausgeworfen werden.
+drive_open_failed = Die Disc konnte nicht gelesen werden. Nimm sie heraus und lege sie erneut ein.
+disc_unreadable = Diese Disc konnte nicht gelesen werden. Sie ist möglicherweise verschmutzt, zerkratzt oder kein PS2-Spiel.
+scan_cancelled = Abgebrochen. Lege die Disc erneut ein, um es noch einmal zu versuchen.
+mount_failed = Die Kopie ist gespeichert, aber das Spiel konnte nicht automatisch eingerichtet werden.
+start_failed = PS2 Disc Cache konnte nicht gestartet werden.
+ready = PS2 Disc Cache ist bereit. Lege eine PS2-Disc ein.
+overlay_copying = Kopieren...
+overlay_checking = Kopie wird geprüft...
+overlay_warn = Disc nicht entfernen
+
+[it]
+ask_copy = Questo disco PS2 non è ancora sul disco rigido.\nPremi R3 per copiarlo ({1} s rimanenti).
+copy_skipped = Copia saltata. Reinserisci il disco per ricevere di nuovo la richiesta.
+copy_title = Copia del disco PS2: {1}\nPremi L3 + R3 per annullare.
+copy_done = Copia PS2 completata: {1}. Avvia il gioco dall'icona del disco nel menu Gioco.
+cancel_removed = Disco PS2 rimosso. Copia annullata.\n{1}\nCopia incompleta eliminata. Reinserisci il disco per ricominciare.
+cancel_other = Copia PS2 annullata.\n{1}\nLa copia incompleta è stata eliminata.
+no_space = Spazio libero insufficiente sul disco rigido per questo disco.
+name_exists = Sul disco rigido esiste già un file diverso con lo stesso nome, quindi la copia non è stata avviata.
+copy_not_started = Impossibile avviare la copia. Il disco rigido potrebbe essere pieno o protetto.
+info_copying = Copia del tuo disco PS2 sul disco rigido.\nAttendi e non avviare ancora il gioco.\nPremi L3 + R3 per annullare.
+info_checking = Copia terminata. Verifica della completezza in corso...
+progress_copy = Copia del disco PS2: {1}% ({2} di {3} GB)\nNon avviare ancora il gioco.\nPremi L3 + R3 per annullare.
+progress_check = Verifica della copia: {1}% ({2} di {3} GB)\nNon avviare ancora il gioco.\nPremi L3 + R3 per annullare.
+check_failed = La copia non ha superato la verifica finale ed è stata rimossa. Riprova.
+copy_failed = Qualcosa è andato storto durante la copia, quindi la copia incompleta è stata rimossa. Riprova.
+eject_failed = Impossibile espellere il disco. Il gioco resta montato.
+tidy_failed = Impossibile fare pulizia dopo la rimozione del disco.
+eject_after_unmount = Il gioco è stato smontato, ma non è stato possibile espellere il disco.
+drive_open_failed = Impossibile leggere il disco. Estrailo e reinseriscilo.
+disc_unreadable = Impossibile leggere questo disco. Potrebbe essere sporco, graffiato o non essere un gioco PS2.
+scan_cancelled = Annullato. Reinserisci il disco per riprovare.
+mount_failed = La copia è salvata, ma non è stato possibile preparare il gioco automaticamente.
+start_failed = PS2 Disc Cache non è riuscito ad avviarsi.
+ready = PS2 Disc Cache è pronto. Inserisci un disco PS2.
+overlay_copying = Copia in corso...
+overlay_checking = Verifica della copia...
+overlay_warn = Non rimuovere il disco
+
+[ja]
+ask_copy = このPS2ディスクはまだハードディスクにありません。\nR3ボタンでコピーします(残り{1}秒)。
+copy_skipped = コピーをスキップしました。もう一度確認するには、ディスクを入れ直してください。
+copy_title = PS2ディスクをコピー中: {1}\nL3 + R3ボタンでキャンセルできます。
+copy_done = PS2ディスクのコピーが完了しました: {1}。「ゲーム」メニューのディスクアイコンからゲームを起動してください。
+cancel_removed = PS2ディスクが取り出されました。コピーをキャンセルしました。\n{1}\n未完了のコピーを削除しました。最初からやり直すには、ディスクを入れ直してください。
+cancel_other = PS2ディスクのコピーをキャンセルしました。\n{1}\n未完了のコピーを削除しました。
+no_space = このディスクをコピーするためのハードディスクの空き容量が足りません。
+name_exists = 同じ名前の別のファイルがすでにハードディスクにあるため、コピーを開始しませんでした。
+copy_not_started = コピーを開始できませんでした。ハードディスクがいっぱいか、書き込みが保護されている可能性があります。
+info_copying = PS2ディスクをハードディスクにコピーしています。\nしばらくお待ちください。まだゲームを起動しないでください。\nL3 + R3ボタンでキャンセルできます。
+info_checking = コピーが終わりました。内容を確認しています...
+progress_copy = PS2ディスクをコピー中: {1}%({2} / {3} GB)\nまだゲームを起動しないでください。\nL3 + R3ボタンでキャンセルできます。
+progress_check = コピーを確認中: {1}%({2} / {3} GB)\nまだゲームを起動しないでください。\nL3 + R3ボタンでキャンセルできます。
+check_failed = コピーが最終確認に合格しなかったため、削除しました。もう一度お試しください。
+copy_failed = コピー中に問題が発生したため、未完了のコピーを削除しました。もう一度お試しください。
+eject_failed = ディスクを取り出せませんでした。ゲームはマウントされたままです。
+tidy_failed = ディスクの取り出し後の後片付けができませんでした。
+eject_after_unmount = ゲームのマウントは解除されましたが、ディスクを取り出せませんでした。
+drive_open_failed = ディスクを読み取れませんでした。ディスクを取り出して、もう一度入れてください。
+disc_unreadable = このディスクを読み取れませんでした。汚れや傷があるか、PS2のゲームではない可能性があります。
+scan_cancelled = キャンセルしました。もう一度試すには、ディスクを入れ直してください。
+mount_failed = コピーは保存されましたが、ゲームを自動で準備できませんでした。
+start_failed = PS2 Disc Cacheを起動できませんでした。
+ready = PS2 Disc Cacheの準備ができました。PS2ディスクを入れてください。
+overlay_copying = コピー中...
+overlay_checking = コピーを確認中...
+overlay_warn = ディスクを取り出さないでください
+
+[ru]
+ask_copy = Этого диска PS2 ещё нет на жёстком диске.\nНажмите R3, чтобы скопировать его (осталось {1} с).
+copy_skipped = Копирование пропущено. Вставьте диск заново, чтобы запрос появился снова.
+copy_title = Копирование диска PS2: {1}\nНажмите L3 + R3 для отмены.
+copy_done = Копирование PS2 завершено: {1}. Запустите игру с помощью значка диска в меню «Игра».
+cancel_removed = Диск PS2 извлечён. Копирование отменено.\n{1}\nНезавершённая копия удалена. Вставьте диск заново, чтобы начать сначала.
+cancel_other = Копирование PS2 отменено.\n{1}\nНезавершённая копия удалена.
+no_space = На жёстком диске недостаточно свободного места для этого диска.
+name_exists = На жёстком диске уже есть другой файл с таким же именем, поэтому копирование не начато.
+copy_not_started = Не удалось начать копирование. Возможно, жёсткий диск заполнен или защищён от записи.
+info_copying = Идёт копирование диска PS2 на жёсткий диск.\nПодождите и пока не запускайте игру.\nНажмите L3 + R3 для отмены.
+info_checking = Копирование завершено. Проверяется целостность...
+progress_copy = Копирование диска PS2: {1}% ({2} из {3} ГБ)\nПока не запускайте игру.\nНажмите L3 + R3 для отмены.
+progress_check = Проверка копии: {1}% ({2} из {3} ГБ)\nПока не запускайте игру.\nНажмите L3 + R3 для отмены.
+check_failed = Копия не прошла итоговую проверку и была удалена. Повторите попытку.
+copy_failed = При копировании произошла ошибка, незавершённая копия удалена. Повторите попытку.
+eject_failed = Не удалось извлечь диск. Игра остаётся смонтированной.
+tidy_failed = Не удалось выполнить очистку после извлечения диска.
+eject_after_unmount = Игра размонтирована, но диск извлечь не удалось.
+drive_open_failed = Не удалось прочитать диск. Извлеките его и вставьте снова.
+disc_unreadable = Не удалось прочитать этот диск. Возможно, он грязный, поцарапан или это не игра PS2.
+scan_cancelled = Отменено. Вставьте диск снова, чтобы повторить.
+mount_failed = Копия сохранена, но игру не удалось подготовить автоматически.
+start_failed = Не удалось запустить PS2 Disc Cache.
+ready = PS2 Disc Cache готов. Вставьте диск PS2.
+overlay_copying = Копирование...
+overlay_checking = Проверка копии...
+overlay_warn = Не извлекайте диск
+
+[pl]
+ask_copy = Tej płyty PS2 nie ma jeszcze na dysku twardym.\nNaciśnij R3, aby ją skopiować (pozostało {1} s).
+copy_skipped = Pominięto kopiowanie. Włóż płytę ponownie, aby zostać zapytanym jeszcze raz.
+copy_title = Kopiowanie płyty PS2: {1}\nNaciśnij L3 + R3, aby anulować.
+copy_done = Kopiowanie PS2 zakończone: {1}. Uruchom grę z ikony płyty w menu Gra.
+cancel_removed = Wyjęto płytę PS2. Kopiowanie anulowane.\n{1}\nNiedokończona kopia została usunięta. Włóż płytę ponownie, aby zacząć od nowa.
+cancel_other = Kopiowanie PS2 anulowane.\n{1}\nNiedokończona kopia została usunięta.
+no_space = Za mało wolnego miejsca na dysku twardym dla tej płyty.
+name_exists = Na dysku twardym jest już inny plik o tej samej nazwie, więc kopiowanie nie zostało rozpoczęte.
+copy_not_started = Nie udało się rozpocząć kopiowania. Dysk twardy może być pełny lub chroniony.
+info_copying = Kopiowanie płyty PS2 na dysk twardy.\nPoczekaj i nie uruchamiaj jeszcze gry.\nNaciśnij L3 + R3, aby anulować.
+info_checking = Kopiowanie zakończone. Sprawdzanie, czy kopia jest kompletna...
+progress_copy = Kopiowanie płyty PS2: {1}% ({2} z {3} GB)\nNie uruchamiaj jeszcze gry.\nNaciśnij L3 + R3, aby anulować.
+progress_check = Sprawdzanie kopii: {1}% ({2} z {3} GB)\nNie uruchamiaj jeszcze gry.\nNaciśnij L3 + R3, aby anulować.
+check_failed = Kopia nie przeszła końcowej weryfikacji i została usunięta. Spróbuj ponownie.
+copy_failed = Podczas kopiowania coś poszło nie tak, więc niedokończona kopia została usunięta. Spróbuj ponownie.
+eject_failed = Nie udało się wysunąć płyty. Gra pozostaje zamontowana.
+tidy_failed = Nie udało się posprzątać po wyjęciu płyty.
+eject_after_unmount = Gra została odmontowana, ale nie udało się wysunąć płyty.
+drive_open_failed = Nie udało się odczytać płyty. Wyjmij ją i włóż ponownie.
+disc_unreadable = Nie udało się odczytać tej płyty. Może być brudna, porysowana lub nie być grą PS2.
+scan_cancelled = Anulowano. Włóż płytę ponownie, aby spróbować jeszcze raz.
+mount_failed = Kopia została zapisana, ale nie udało się automatycznie przygotować gry.
+start_failed = Nie udało się uruchomić PS2 Disc Cache.
+ready = PS2 Disc Cache jest gotowy. Włóż płytę PS2.
+overlay_copying = Kopiowanie...
+overlay_checking = Sprawdzanie kopii...
+overlay_warn = Nie wyjmuj płyty
